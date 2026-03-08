@@ -1,0 +1,90 @@
+*{
+    margin: 1px;
+    padding: 1px;
+    background-color: beige;
+    justify-content: center;
+    align-items: center;
+}
+h1,h2,h3,h4 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.mainC{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* align-items: center;
+    height: 450px;
+    width: 450px; 
+    background-color: red; */
+}
+.first{
+    border-radius: 15%;
+    display: flex;
+    justify-content: baseline;
+    /* margin: 1.5rem;
+    padding: 1.5rem;
+    border: 2px solid black; */
+}
+.second{
+    border-radius: 15%;
+    display: flex;
+    justify-content: baseline;
+    /* margin: 1.5rem;
+    padding: 1.5rem;
+    border: 2px solid black; */
+}
+#yellow{
+    height : 100px;
+    width: 100px;
+    background-color: yellow;
+    border-radius: 15%;
+    margin: 1.5rem;
+    padding: 1.5rem;
+    border: 2px solid black;
+}
+
+#red{
+    height : 100px;
+    width: 100px;
+    background-color: red;
+    border-radius: 15%;
+    margin: 1.5rem;
+    padding: 1.5rem;
+    border: 2px solid black;
+}
+#blue{
+    height : 100px;
+    width: 100px;
+    background-color: blue;
+    border-radius: 15%;
+    margin: 1.5rem;
+    padding: 1.5rem;
+    border: 2px solid black;
+}
+#green{
+    height : 100px;
+    width: 100px;
+    background-color: green;
+    border-radius: 15%;
+    margin: 1.5rem;
+    padding: 1.5rem;
+    border: 2px solid black;
+}
+button{
+    /* display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center; */
+}
+.flash{
+    background-color: white !important;
+}
+.userFlash{
+    background-color: white !important;
+}
+.gameFlash{
+    background-color: white !important;
+}
